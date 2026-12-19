@@ -44,8 +44,6 @@ Overhead measured here: about 0.03 ms per call for issue + verify + execute, in 
 
 Open an issue with a policy, a tool, or an `observe()` that fools it. Reproductions that show a bypass are the most useful contribution.
 
-
-It has this already, do you want me to remove this? And paste the new one?
 ## Test output
 
 Real output of `python3 agentgate.py --selftest`, run in GitHub Codespaces: 14 tests, all passing. See [selftest_output.txt](selftest_output.txt).
