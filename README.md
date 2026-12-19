@@ -43,3 +43,18 @@ Overhead measured here: about 0.03 ms per call for issue + verify + execute, in 
 ## Break it
 
 Open an issue with a policy, a tool, or an `observe()` that fools it. Reproductions that show a bypass are the most useful contribution.
+
+
+It has this already, do you want me to remove this? And paste the new one?
+## Test output
+
+Real output of `python3 agentgate.py --selftest`, run in GitHub Codespaces: 14 tests, all passing. See [selftest_output.txt](selftest_output.txt).
+
+## Research background
+
+- Paper 1 (Aug 2026): [From Semantic Decisions to Single-Use Execution Authorization: A Vulnerability-Driven Runtime Security Study of the SVP Kernel](https://doi.org/10.5281/zenodo.21954019)
+- Paper 2 (Nov 2026): [Detecting Unlogged and Collateral Effects in AI Agent Workflows: A Read-Only State-Observation and Attribution Study](https://doi.org/10.5281/zenodo.24487440)
+
+## Work with me
+
+Available for a paid agent-effect audit: gokuljayaprakashnair@gmail.com
