@@ -1,0 +1,22 @@
+test_audit_chain_detects_edit (__main__.T.test_audit_chain_detects_edit) ... ok
+test_authorized_in_bounds (__main__.T.test_authorized_in_bounds) ... ok
+test_budget (__main__.T.test_budget) ... ok
+test_concurrent_replay_single_execution (__main__.T.test_concurrent_replay_single_execution) ... ok
+test_expired_refused (__main__.T.test_expired_refused) ... ok
+test_forged_token_refused (__main__.T.test_forged_token_refused) ... ok
+test_fs_observer_real_files (__main__.T.test_fs_observer_real_files) ... ok
+test_github_observer_against_local_fake_api (__main__.T.test_github_observer_against_local_fake_api) ... /home/codespace/.python/current/lib/python3.14/unittest/case.py:615: ResourceWarning: unclosed <socket.socket fd=3, family=2, type=1, proto=0, laddr=('127.0.0.1', 37921)>
+  result = method()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_hidden_effect_divergent (__main__.T.test_hidden_effect_divergent) ... ok
+test_no_effect_indeterminate (__main__.T.test_no_effect_indeterminate) ... ok
+test_policy_denies_unauthorized_title (__main__.T.test_policy_denies_unauthorized_title) ... ok
+test_replay_refused (__main__.T.test_replay_refused) ... ok
+test_tampered_params_refused (__main__.T.test_tampered_params_refused) ... ok
+test_unknown_tool_and_param (__main__.T.test_unknown_tool_and_param) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.574s
+
+OK
